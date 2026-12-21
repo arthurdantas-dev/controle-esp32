@@ -24,7 +24,7 @@ jobs:
 
       - name: Compilar
         run: |
-          arduino-cli compile --fqbn esp32-bluepad32:esp32:esp32 firmware
+          arduino-cli compile --fqbn esp32-bluepad32:esp32:esp32 --output-dir firmware/build firmware
 
       - uses: actions/upload-artifact@v4
         with:
